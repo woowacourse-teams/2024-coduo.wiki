@@ -6,6 +6,17 @@
 
 코딩해듀오는 페어프로그래밍을 돕는 어쩌고 저쩌고
 
+### Tech Stack
+
+#### 🎨 Frontend
+- React
+
+#### 👯‍♀️ Backend
+- Spring
+
+#### 🏗️ Infra
+- AWS
+
 ## 02. 팀 그라운드 룰
 
 ## 03. FE 컨벤션
