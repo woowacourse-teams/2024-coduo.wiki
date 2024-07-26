@@ -6,5 +6,5 @@
 - [⚙️ 기능 명세서](https://github.com/woowacourse-teams/2024-coduo/wiki/%E2%9A%99%EF%B8%8F-%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8%EC%84%9C)
 - [🗂️ 팀 그라운드 룰](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%97%82%EF%B8%8F-%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 ## BE
-
+- [🚚 백엔드 컨벤션](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%9A%9A-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 ## FE 
