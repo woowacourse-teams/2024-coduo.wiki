@@ -9,3 +9,6 @@
 - [🚚 백엔드 컨벤션](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%9A%9A-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 ## FE 
 - [🎨 프런트 컨벤션](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%8E%A8-%ED%94%84%EB%9F%B0%ED%8A%B8-%EC%BB%A8%EB%B2%A4%EC%85%98)
+
+## 스프린트 기록
+- [✏️ 3차 스프린트 핵심 기능 목록]()
