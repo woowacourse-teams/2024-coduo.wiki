@@ -60,5 +60,5 @@ E2E 테스트에 있어 편리한 기능들을 제공해줍니다. 또한 BDD패
 
 # 🔎 인프라
 - Docker
-- Amazon EC2
+- AWS
 - Github Actions
