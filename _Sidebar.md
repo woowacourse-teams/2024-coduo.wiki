@@ -5,6 +5,11 @@
 - [📝 사용자 시나리오](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%93%9D-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 - [⚙️ 기능 명세서](https://github.com/woowacourse-teams/2024-coduo/wiki/%E2%9A%99%EF%B8%8F-%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8%EC%84%9C)
 - [🗂️ 팀 그라운드 룰](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%97%82%EF%B8%8F-%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+## 정보
+- 브랜치 전략
+- 인프라
+- API
+- 배포
 ## BE
 - [🚚 백엔드 컨벤션](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%9A%9A-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 ## FE 
