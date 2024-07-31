@@ -10,6 +10,7 @@
 - 인프라
 - API
 - 배포
+- [🏛️ ERD](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%8F%9B%EF%B8%8F-ERD)
 ## BE
 - [🚚 백엔드 컨벤션](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%9A%9A-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 ## FE 
