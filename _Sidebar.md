@@ -8,8 +8,7 @@
 ## 정보
 - [🪵 브랜치 전략](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%AA%B5-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 - 인프라
-- API
-- 배포
+- CI/CD
 - [🏛️ ERD](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%8F%9B%EF%B8%8F-ERD)
 ## BE
 - [🛠️ 기술 스택](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%9B%A0%EF%B8%8F-%5BBE%5D-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
