@@ -7,7 +7,7 @@
 - [🗂️ 팀 그라운드 룰](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%97%82%EF%B8%8F-%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 ## 정보
 - [🪵 브랜치 전략](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%AA%B5-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
-- 인프라
+- [🪜 인프라](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%AA%9C-%EC%9D%B8%ED%94%84%EB%9D%BC)
 - CI/CD
 - [🏛️ ERD](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%8F%9B%EF%B8%8F-ERD)
 ## BE
