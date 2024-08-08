@@ -19,3 +19,4 @@
 - [📄 코드 컨벤션](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%8E%A8-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [📄 깃허브 컨벤션](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%93%84-%EA%B9%83%ED%97%88%EB%B8%8C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [⚙️ 테스트 전략](https://github.com/woowacourse-teams/2024-coduo/wiki/%E2%9A%99%EF%B8%8F-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A0%84%EB%9E%B5)
+- [💭 Sentry 설정](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%92%AD-Sentry-%EC%84%A4%EC%A0%95)
