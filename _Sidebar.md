@@ -18,3 +18,4 @@
 - [⚙️ 기술 스택](https://github.com/woowacourse-teams/2024-coduo/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [📄 코드 컨벤션](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%8E%A8-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [📄 깃허브 컨벤션](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%93%84-%EA%B9%83%ED%97%88%EB%B8%8C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [⚙️ 테스트 전략]()
