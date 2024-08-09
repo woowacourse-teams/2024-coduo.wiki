@@ -23,5 +23,6 @@
 - [📄 코드 컨벤션](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%8E%A8-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [📄 깃허브 컨벤션](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%93%84-%EA%B9%83%ED%97%88%EB%B8%8C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [🧩 테스트 전략](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%A7%A9-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A0%84%EB%9E%B5)
+- [테스트 명세서]
 - [💭 모니터링 및 디버깅 전략](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%92%AD-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EB%B0%8F-%EB%94%94%EB%B2%84%EA%B9%85-%EC%A0%84%EB%9E%B5)
 - [🚀 프론트엔드 인프라 기본 구조](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%9A%80-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B8%B0%EB%B3%B8-%EA%B5%AC%EC%A1%B0)
