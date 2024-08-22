@@ -16,6 +16,7 @@
 - [🚚 백엔드 컨벤션](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%9A%9A-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [🖥️ 로깅&모니터링](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%96%A5%EF%B8%8F-%EB%A1%9C%EA%B9%85&%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81)
 - [🚀 CI&CD](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%9A%80-CI&CD)
+- [📚 DB 권한 설정](https://github.com/woowacourse-teams/2024-coduo/wiki/DB-%EA%B6%8C%ED%95%9C-%EC%84%A4%EC%A0%95)
 
 
 ## FE 
