@@ -608,7 +608,8 @@ DELETE /api/{accessCode}/category/{categoryId}
 
 ## 링크
 
-- 조회 <br/>GET /{accessCode}/reference-link
+- 조회 <br/>
+GET /{accessCode}/reference-link
 `pairRoomRepository.fetchByAccessCode`
 `referenceLinkRepository.findByPairRoomEntity`
 `openGraphRepository.findByReferenceLinkEntityId`
@@ -664,7 +665,8 @@ DELETE /api/{accessCode}/category/{categoryId}
     ![스크린샷 2024-09-26 오후 11.57.23.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/638bbb1f-d3a5-463c-b54f-56c637b1d116/5442152c-bd92-4893-b987-e2a30aaa6344/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-09-26_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_11.57.23.png)
     
 
-- 카테고리 필터링 조회 GET /{accessCode}/reference-link?categoryId=
+- 카테고리 필터링 조회 <br/>
+GET /{accessCode}/reference-link?categoryId=
 `pairRoomRepository.fetchByAccessCode`
 `categoryRepository.fetchByPairRoomAndCategoryId`
 `referenceLinkRepository.findByPairRoomEntity`
@@ -734,7 +736,7 @@ DELETE /api/{accessCode}/category/{categoryId}
     ![스크린샷 2024-09-27 오전 1.19.22.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/638bbb1f-d3a5-463c-b54f-56c637b1d116/a16090b9-9244-477e-94d0-c0d4e4b4d477/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-09-27_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_1.19.22.png)
     
 
-- 생성 POST /api/{accessCode}/reference-link
+- 생성 <br/>POST /api/{accessCode}/reference-link
 `categoryRepository.fetchByPairRoomAndCategoryId`
 `referenceLinkRepository.save`
     
