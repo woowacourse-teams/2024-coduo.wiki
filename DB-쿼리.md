@@ -3,7 +3,7 @@
 ## 페어룸
 
 - 페어룸 생성 <br/>
-POST /api/pair-room
+POST /api/pair-room <br/>
 `pairRoomRepository.findAll`
 `pairRoomRepository.save`
     
@@ -43,7 +43,7 @@ POST /api/pair-room
     
 <br/>
 - 페어룸 조회 <br/>
-GET /api/pair-room
+GET /api/pair-room <br/>
 `pairRoomRepository.fetchByAccessCode`
 `timerRepository.fetchTimerByPairRoomId`
     
