@@ -17,6 +17,7 @@
 - [🖥️ 로깅&모니터링](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%96%A5%EF%B8%8F-%EB%A1%9C%EA%B9%85&%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81)
 - [🚀 CI&CD](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%9A%80-CI&CD)
 - [📚 DB 권한 설정](https://github.com/woowacourse-teams/2024-coduo/wiki/DB-%EA%B6%8C%ED%95%9C-%EC%84%A4%EC%A0%95)
+- [🧧 스키마](https://github.com/woowacourse-teams/2024-coduo/wiki/%ED%85%8C%EC%9D%B4%EB%B8%94-%EC%8A%A4%ED%82%A4%EB%A7%88)
 - [💨 더미 데이터 삽입](https://github.com/woowacourse-teams/2024-coduo/wiki/%EB%8D%94%EB%AF%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%83%9D%EC%84%B1)
 - [💘 DB 성능 개선기](https://github.com/woowacourse-teams/2024-coduo/wiki/DB-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EA%B8%B0)
 - [🔖 DB 쿼리 및 인덱스](https://github.com/woowacourse-teams/2024-coduo/wiki/DB-%EC%BF%BC%EB%A6%AC-%EB%B0%8F-%EC%9D%B8%EB%8D%B1%EC%8A%A4)
