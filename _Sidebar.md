@@ -23,7 +23,7 @@
 - [🔖 DB 쿼리 및 인덱스](https://github.com/woowacourse-teams/2024-coduo/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%82%AC%EC%9A%A9-%EC%BF%BC%EB%A6%AC-%EC%A0%95%EB%A6%AC-%EB%B0%8F-%EC%9D%B8%EB%8D%B1%EC%8A%A4-%EC%84%A4%EC%A0%95)
 - [🔧TPS 및 톰캣 & HikariCP 설정](https://github.com/woowacourse-teams/2024-coduo/wiki/TPS-%EB%B0%8F-%ED%86%B0%EC%BA%A3-&-HikariCP-%EC%84%A4%EC%A0%95)
 - [😈무중단 배포](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%98%88%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%B0%B0%ED%8F%AC)
-- [📡 사용자 수에 따란 점진적 개선 방안]()
+- [📡 사용자 수에 따란 점진적 개선 방안](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%93%A1-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%88%98%EC%97%90-%EB%94%B0%EB%9E%80-%EC%A0%90%EC%A7%84%EC%A0%81-%EA%B0%9C%EC%84%A0-%EB%B0%A9%EC%95%88)
 
 ## FE 
 ### 기술
