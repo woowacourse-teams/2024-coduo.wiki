@@ -344,3 +344,18 @@
 </p>
 
 > 결론: 약 2%대의 Request Timeout의 개선을 위해 Tomcat acceptCount를 상향 조정하였지만, 뚜렷한 변화를 관찰하지 못하였다. 
+
+## 결과
+**적용 값**
+- HickariCP Max-pool-size: 10
+- Tomcat Max-Thread: 150
+- Tomcat Accept-Count: 100
+- Tomcat Max-connection: 6000
+
+실험을 통해 예측한 예상 값과 함께 운영서버와 같은 환경(db.m6gd.large)의 데이터베이스를 사용하여 최종 TPS를 측정한다.
+
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/cd8f7d26-c867-407f-a896-c9c4876e1639" width="600"/>  
+</p>
+
+220.47TPS로 목표치와 근사한 결과를 확인했다.
