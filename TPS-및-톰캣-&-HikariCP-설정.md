@@ -21,19 +21,27 @@
 
 # 1. 단일 테스트
 - ‘코딩해듀오’ 서비스 사용자들이 페어 프로그래밍을 진행에 도움주는 몇가지 기능을 추려  하나의 API건 별로 TPS 측정을 실시하고 특이사항을 관찰한다.
-![image](https://github.com/user-attachments/assets/ac4fc0ab-62f4-43d2-8f33-a3131138395a)
-- 가상 사용자 200백명을 대상으로 2분간 50명씩 늘려가며 총 8분동안 테스트
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/ac4fc0ab-62f4-43d2-8f33-a3131138395a" width="600"/>  
+</p>
 
+- 가상 사용자 200백명을 대상으로 2분간 50명씩 늘려가며 총 8분동안 테스트
 
 ## 페어룸
 
 ### 페어룸 생성 TPS    
 > 시나리오: 각 사용자는 1초에 한번씩 `[POST] /api/pair-room` API를 호출한다.
-    
-![image](https://github.com/user-attachments/assets/7ce61f77-1fd9-47c6-9dca-ed7dd7c2acd5)
+
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/7ce61f77-1fd9-47c6-9dca-ed7dd7c2acd5" width="600"/>  
+</p>
+
 - TPS 추이 
-    
-![image](https://github.com/user-attachments/assets/c03b4695-d453-44ca-9463-7bc6bca0d565)
+
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/c03b4695-d453-44ca-9463-7bc6bca0d565" width="600"/>  
+</p>
+
 - 성능 테스트 실행 결과 메트릭
     
 **시나리오 TPS**
@@ -45,11 +53,17 @@
 
 ### 페어룸 조회 TPS
 > 시나리오: 각 사용자는 1초에 한번씩  `[GET] /api/pair-room/{accessCode}` API를 호출한다.
-    
-![image](https://github.com/user-attachments/assets/6c9e42b6-60cf-4bcd-83f2-941935e71385)  
+
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/6c9e42b6-60cf-4bcd-83f2-941935e71385" width="600"/>  
+</p>
+
 - TPS 추이 
-    
-![image](https://github.com/user-attachments/assets/ea2746cf-fb7e-44e3-a1e8-6872c2d9d2d7)
+
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/ea2746cf-fb7e-44e3-a1e8-6872c2d9d2d7" width="600"/>  
+</p>
+
 - 성능 테스트 실행 결과 메트릭
     
 **시나리오 TPS** 
@@ -58,11 +72,17 @@
 ### 페어룸 상태 변경 TPS
     
 > 시나리오: 각 사용자는 1초에 한번씩 `[PATCH] /api/pair-room/{accessCode}/status` API를 호출한다.
-    
-![image](https://github.com/user-attachments/assets/eab90f1f-bc04-4703-ab28-1a54ccac60c4)
+
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/eab90f1f-bc04-4703-ab28-1a54ccac60c4" width="600"/>  
+</p>
+
 - TPS 추이 
 
-![image](https://github.com/user-attachments/assets/4418bfd8-55eb-4e0d-b178-f1e91ad03e65)
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/4418bfd8-55eb-4e0d-b178-f1e91ad03e65" width="600"/>  
+</p>
+
 - 성능 테스트 실행 결과 메트릭
     
 **시나리오 TPS**
@@ -76,11 +96,17 @@
 > 시나리오: 각 사용자는 1초에 한번씩  아래 API 호출
 > 1. `[POST] /api/pair-room`  방 생성
 > 2. `[POST] /api/{accessCode}/todos`  방에 TODO 리스트 생성
-    
-![image](https://github.com/user-attachments/assets/a91ce28a-cd38-4acd-8328-8ccb8e0531b3)
+
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/a91ce28a-cd38-4acd-8328-8ccb8e0531b3" width="600"/>  
+</p>
+
 - TPS 추이
-    
-![image](https://github.com/user-attachments/assets/c2ab0ed3-cd02-4a62-8a00-400eab82560b)
+
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/c2ab0ed3-cd02-4a62-8a00-400eab82560b" width="600"/>  
+</p>
+  
 - 성능 테스트 실행 결과 메트릭
     
 **시나리오 TPS**
@@ -95,11 +121,17 @@
 > 시나리오: 각 사용자는 1초에 한번씩  아래 API 호출
 > 1. `[POST] /api/{accessCode}/todos`  방에 TODO 리스트 생성
 > 2. `[GET] /api/{accessCode}/todos` TODO 리스트 조회
-    
-![image](https://github.com/user-attachments/assets/31de8bae-5167-47b9-8c8f-d15111cb9e89)
+   
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/31de8bae-5167-47b9-8c8f-d15111cb9e89" width="600"/>  
+</p>
+ 
 - TPS 추이
-    
-![image](https://github.com/user-attachments/assets/a941673e-014a-4c9b-be8f-7b1c7f0bcd1a)
+
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/a941673e-014a-4c9b-be8f-7b1c7f0bcd1a" width="600"/>  
+</p>
+
 - 성능 테스트 실행 결과 메트릭
     
 **시나리오 TPS**
@@ -116,11 +148,17 @@
 ### 레퍼런스 링크 생성 TPS
     
 > 시나리오: 각 사용자는 1초에 한번씩 `[POST] /api/{accessCode}/reference-link` API를 호출한다.
-    
-![image](https://github.com/user-attachments/assets/aed09f76-563b-4f5a-9c28-1427f715dfa7)
+
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/aed09f76-563b-4f5a-9c28-1427f715dfa7" width="600"/>  
+</p>
+
 - TPS 추이
-    
-![image](https://github.com/user-attachments/assets/6b1d9d81-6abf-4f16-b82e-972b7784e748)
+  
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/6b1d9d81-6abf-4f16-b82e-972b7784e748" width="600"/>  
+</p>
+
 - 성능 테스트 실행 결과 메트릭
     
 **시나리오 TPS**
@@ -131,11 +169,17 @@
 ### 카테고리 생성 TPS
     
 > 각 사용자는 1초에 한번씩 `[POST] /api/{accessCode}/category` API를 호출한다.
- 
-![image](https://github.com/user-attachments/assets/5ef1178a-8e4f-405d-a806-12d6925cbc30)
+
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/5ef1178a-8e4f-405d-a806-12d6925cbc30" width="600"/>  
+</p>
+
 - 초당 요청 성공률
 
-![image](https://github.com/user-attachments/assets/caeca2d2-67de-4e75-9475-57ae5f4e21f4)
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/caeca2d2-67de-4e75-9475-57ae5f4e21f4" width="600"/>  
+</p>
+
 - 성능 테스트 실행 결과 메트릭
 
 **시나리오 TPS**
@@ -176,7 +220,9 @@
 
 **테스트 환경**
 
-![image](https://github.com/user-attachments/assets/43c74d68-a7d9-4bf3-a914-2a87fa31ee1e)
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/43c74d68-a7d9-4bf3-a914-2a87fa31ee1e" width="600"/>  
+</p>
 
 - 0~4분: 50명 순차적으로 증가
 - 4~8분: 100명 순차적으로 증가
@@ -192,8 +238,9 @@
 
 ### 1. Max Connection Pool 20개
 
-![image](https://github.com/user-attachments/assets/19e25d98-ad21-438e-bd1b-2b3d60d94637)
-
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/19e25d98-ad21-438e-bd1b-2b3d60d94637" width="600"/>  
+</p>
 
 - TPS: 7.9
 - 특정 상황에서 connection이 반환되지 않아 요청이 pending 상태가 된다.
@@ -201,8 +248,9 @@
 
 ### 2. Max Connection Pool 10개
 
-![image](https://github.com/user-attachments/assets/f06bed07-eefd-4ac6-90f6-8cf554255c97)
-
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/f06bed07-eefd-4ac6-90f6-8cf554255c97" width="600"/>  
+</p>
 
 - TPS: 10.8
 - 특정 상황에서 connection이 반환되지 않아 요청이 pending 상태가 된다.
@@ -210,10 +258,13 @@
 
 ### Pool 개수 별 수치 변화
 
-![image](https://github.com/user-attachments/assets/6dcc7b7e-ca87-4385-88e6-a611bf5d41cb)
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/6dcc7b7e-ca87-4385-88e6-a611bf5d41cb" width="600"/>  
+</p>
 
-![image](https://github.com/user-attachments/assets/1c802b2a-f7a5-4c05-8853-409ddd6f6467)
-
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/1c802b2a-f7a5-4c05-8853-409ddd6f6467" width="600"/>  
+</p>
 
 - 왼쪽부터 시간 순으로 max-connection-pool의 수는 10개, 20개, 5개이다.
 - 측정 결과 default 설정인 10개일 때 가장 TPS가 높았고, 20개와 5개일 때 비슷한 수치를 보였다.
@@ -246,10 +297,12 @@
 - accept-count: 300
 - Max-Connection: 10,000
 
-![image](https://github.com/user-attachments/assets/b3ed5eb4-46f3-4ba2-aeb5-508bfb0fc5d2)
-
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/b3ed5eb4-46f3-4ba2-aeb5-508bfb0fc5d2" width="600"/>  
+</p>
 
 ### TPS
+
 ![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/638bbb1f-d3a5-463c-b54f-56c637b1d116/97befb21-f77a-4e3b-98f3-a6c1135e3bce/image.png)
 
 **측정 결과**
@@ -257,15 +310,17 @@
 
 
 ### 1. max-connection
-
-![image](https://github.com/user-attachments/assets/1356e4ef-b1ee-4dc6-a085-22ce38190106)
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/1356e4ef-b1ee-4dc6-a085-22ce38190106" width="600"/>  
+</p>
 
 - 각 max-connection
 - 왼쪽부터 시간 순으로 각각 스레드 수 300개, 200개, 100개이다.
 - 스레드 수가 200개일 때 TPS가 가장 높았고, 300개와 100개는 비슷한 수치를 보였다.
 
-![image](https://github.com/user-attachments/assets/1b475a59-84ee-4f0f-a418-5e73fca5ccc0)
-
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/1b475a59-84ee-4f0f-a418-5e73fca5ccc0" width="600"/>  
+</p>
 
 - 왼쪽부터 시간 순으로 각각 스레드 수 300개, 200개, 100개이다.
 - max-thread 가 100개 일 때
@@ -274,10 +329,13 @@
 
 **100개(디폴트)**
 
-![image](https://github.com/user-attachments/assets/613c5f8e-99a5-45b8-9c29-3b9d68442e72)
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/613c5f8e-99a5-45b8-9c29-3b9d68442e72" width="600"/>  
+</p>
 
-![image](https://github.com/user-attachments/assets/741d2870-3102-4f04-8b55-bc4cc178ddb0)
-
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/741d2870-3102-4f04-8b55-bc4cc178ddb0" width="600"/>  
+</p>
 
 - TPS: 31
 
