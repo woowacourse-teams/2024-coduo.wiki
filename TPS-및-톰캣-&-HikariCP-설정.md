@@ -330,7 +330,7 @@
 - TPS:29.95
 - GC stop the world: 66.1ms
 
-> 결론: Tomcat의 Max-connection 조정으로 인한 뚜렷한 TPS 수치 변화는 몇지만, 8192개에서 6000개로 하향 조정한 결과 CG stop the world 지속시간이 약 4배 개선되었다.
+> 결론: Tomcat의 Max-connection 조정으로 인한 뚜렷한 TPS 수치 변화는 몇지만, 8192개에서 6000개로 하향 조정한 결과 GC stop the world 지속시간이 약 4배 개선되었다.
 
 ### 3. Accept count
 **accept-count: 100**
