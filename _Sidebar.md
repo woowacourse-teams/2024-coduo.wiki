@@ -21,6 +21,7 @@
 - [💨 더미 데이터 삽입](https://github.com/woowacourse-teams/2024-coduo/wiki/%EB%8D%94%EB%AF%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%83%9D%EC%84%B1)
 - [💘 DB 성능 개선기](https://github.com/woowacourse-teams/2024-coduo/wiki/DB-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EA%B8%B0)
 - [🔖 DB 쿼리 및 인덱스](https://github.com/woowacourse-teams/2024-coduo/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%82%AC%EC%9A%A9-%EC%BF%BC%EB%A6%AC-%EC%A0%95%EB%A6%AC-%EB%B0%8F-%EC%9D%B8%EB%8D%B1%EC%8A%A4-%EC%84%A4%EC%A0%95)
+- [🔧TPS 및 톰캣 & HikariCP 설정](https://github.com/woowacourse-teams/2024-coduo/wiki/TPS-%EB%B0%8F-%ED%86%B0%EC%BA%A3-&-HikariCP-%EC%84%A4%EC%A0%95)
 
 ## FE 
 ### 기술
@@ -41,4 +42,3 @@
 ### 인프라
 - [🚀 프론트엔드 인프라 기본 구조](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%9A%80-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B8%B0%EB%B3%B8-%EA%B5%AC%EC%A1%B0)
 - [💭 모니터링 및 디버깅 전략](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%92%AD-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EB%B0%8F-%EB%94%94%EB%B2%84%EA%B9%85-%EC%A0%84%EB%9E%B5)
-- [🔧TPS 및 톰캣 & HikariCP 설정](https://github.com/woowacourse-teams/2024-coduo/wiki/TPS-%EB%B0%8F-%ED%86%B0%EC%BA%A3-&-HikariCP-%EC%84%A4%EC%A0%95)
