@@ -199,7 +199,10 @@
 
 ### 결론
 
-> 데이터베이스 병목 현상이 발생함을 확인하고, 시나리오 테스트를 통해 개선하자.
+>  데이터베이스 병목 현상이 발생함을 확인하고, 시나리오 테스트를 통해 개선한다.
+
+---
+
 
 ## 2. 시나리오 테스트
 
@@ -271,43 +274,18 @@
 - 측정 결과 default 설정인 10개일 때 pending 상태인 커넥션 수가 가장 적었다.
 - 20개일 때 idle 상태인 커넥션이 가장 많았고, 20개와 5개일 때 pending 상태인 커넥션 수가 비슷했다.
 
+> 결론: HikariCP maxPoolSize는 10개 일때 가장 효율이 좋음을 확인했다.
+
+---
+
 ## 톰캣 설정 조정
 
-데이터베이스 병목으로 인해 유미의한 측정이 불가능하여, RDS(db.m6gd.large/ 운영 환경)로  scale up 하여 
-테스트를 진행한다.  순간적인 대량 부하로 HTTP 요청 한계와 TPS 측정한다.
+데이터베이스 병목으로 인해 유미의한 측정이 불가능하여, 시나리오를 단순화하고  순간적인 대량 부하로 HTTP 요청 한계와 TPS 측정한다.
 
-### 시나리오
-
-- 0~30초: 100명
-- 30초~1분: 200명
+### 테스트 환경
+- 0~1분: 100명
+- 1~2분: 200명
 - 1분~1분30초: 300명
-- 1분30초~2분: 400명
-- 2분~2분30초:500명
-- 2분30초~3분: 600명
-- 3분~3분30초:700명
-- 3분30초~4분: 800명
-- 4분~4분30초: 900명
-- 4분30초~5분:1000명
-- 5분~6분: 1500명
-- 6분~7분: 2000명
-
-### 기존 설정
-
-- Max-Thread: 200
-- accept-count: 300
-- Max-Connection: 10,000
-
-<p align="center">
-<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/b3ed5eb4-46f3-4ba2-aeb5-508bfb0fc5d2" width="600"/>  
-</p>
-
-### TPS
-
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/638bbb1f-d3a5-463c-b54f-56c637b1d116/97befb21-f77a-4e3b-98f3-a6c1135e3bce/image.png)
-
-**측정 결과**
-- 149.22 TPS
-
 
 ### 1. max-connection
 <p align="center">
@@ -318,6 +296,23 @@
 - 왼쪽부터 시간 순으로 각각 스레드 수 300개, 200개, 100개이다.
 - 스레드 수가 200개일 때 TPS가 가장 높았고, 300개와 100개는 비슷한 수치를 보였다.
 
+Max-Thread 100
+
+- TPS:30.72
+- 성공률: 94.79
+
+Max-Thread: 150
+
+- TPS: 29.35
+- 성공률: 98.25
+
+Max-Thread 200
+
+- TPS: 29.10
+- 성공률: 97.03
+
+> 결론: TPS에서 유의미한 차이가 없지만,  성공률에서 Thread-max 150개가 98.53으로 가장 안정적이다.
+
 <p align="center">
 <img alt="image.png" height="330" src="https://github.com/user-attachments/assets/1b475a59-84ee-4f0f-a418-5e73fca5ccc0" width="600"/>  
 </p>
@@ -327,7 +322,7 @@
 
 ### 2. Accept count
 
-**100개(디폴트)**
+**100개**
 
 <p align="center">
 <img alt="image.png" height="330" src="https://github.com/user-attachments/assets/613c5f8e-99a5-45b8-9c29-3b9d68442e72" width="600"/>  
