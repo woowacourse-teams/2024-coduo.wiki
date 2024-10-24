@@ -280,64 +280,82 @@
 
 ## 톰캣 설정 조정
 
-데이터베이스 병목으로 인해 유미의한 측정이 불가능하여, 시나리오를 단순화하고  순간적인 대량 부하로 HTTP 요청 한계와 TPS 측정한다.
+데이터베이스 병목으로 인해 유미의한 측정이 불가능하여, 시나리오를 단순화하고 순간적인 대량 부하로 HTTP 요청 한계와 TPS를 측정한다.
 
 ### 테스트 환경
 - 0~1분: 100명
 - 1~2분: 200명
 - 1분~1분30초: 300명
 
-### 1. max-connection
-<p align="center">
-<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/1356e4ef-b1ee-4dc6-a085-22ce38190106" width="600"/>  
-</p>
-
-- 각 max-connection
-- 왼쪽부터 시간 순으로 각각 스레드 수 300개, 200개, 100개이다.
-- 스레드 수가 200개일 때 TPS가 가장 높았고, 300개와 100개는 비슷한 수치를 보였다.
-
-Max-Thread 100
-
-- TPS:30.72
-- 성공률: 94.79
-
-Max-Thread: 150
-
-- TPS: 29.35
-- 성공률: 98.25
-
-Max-Thread 200
-
-- TPS: 29.10
-- 성공률: 97.03
-
-> 결론: TPS에서 유의미한 차이가 없지만,  성공률에서 Thread-max 150개가 98.53으로 가장 안정적이다.
+### 1. max-thread
 
 <p align="center">
 <img alt="image.png" height="330" src="https://github.com/user-attachments/assets/1b475a59-84ee-4f0f-a418-5e73fca5ccc0" width="600"/>  
 </p>
 
 - 왼쪽부터 시간 순으로 각각 스레드 수 300개, 200개, 100개이다.
-- max-thread 가 100개 일 때
 
-### 2. Accept count
+**max-thread: 100**
+- TPS:30.72
+- 성공률: 94.79
 
-**100개**
+**max-thread: 150**
+- TPS: 29.35
+- 성공률: 98.25
 
+**max-thread: 200**
+- TPS: 29.10
+- 성공률: 97.03
+
+> 결론: TPS에서 유의미한 차이가 없지만,  성공률에서 max-thread 150개가 98.53으로 가장 안정적이다.
+
+### 2. max-connection
 <p align="center">
-<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/613c5f8e-99a5-45b8-9c29-3b9d68442e72" width="600"/>  
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/0f210cb6-de27-4b4d-ab79-46983173dfb1" width="600"/>  
 </p>
 
 <p align="center">
-<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/741d2870-3102-4f04-8b55-bc4cc178ddb0" width="600"/>  
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/edfe37c9-40f4-41cd-928c-bf27cd65599" width="600"/>  
 </p>
 
-- TPS: 31
+**max-connection: 4000**
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/d3822fbd-070f-46a6-a661-ec04ec09e3f4" width="600"/>  
+</p>
 
-300개
+- 성공률: 97.47
+- TPS : 27.98
+- GC stop the world: 13.4ms
 
-- 실행 왜 안됨ㅜ
+**max-connection: 6000**
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/4cb4e826-4ed5-41e1-b592-c4202502f43a" width="600"/>  
+</p>
 
-500개
+- 성공률: 98.58
+- TPS: 27.8
+- GC stop the world: 16.6ms
 
-### 3. max connections
+**max-connection: 8000**
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/4710221c-77b0-4462-8db7-1ae388438641" width="600"/>  
+</p>
+
+- 성공률: 98.53
+- TPS:29.95
+- GC stop the world: 66.1ms
+
+> 결론: Tomcat의 Max-connection 조정으로 인한 뚜렷한 TPS 수치 변화는 몇지만, 8192개에서 6000개로 하향 조정한 결과 CG stop the world 지속시간이 약 4배 개선되었다.
+
+### 3. Accept count
+**accept-count: 100**
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/29d77ea8-50d2-441f-9389-963bc8adb9ce" width="600"/>  
+</p>
+
+**accept-count: 200**
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/26a37c42-6faa-4618-946f-2d936aa6c81b" width="600"/>  
+</p>
+
+> 결론: 약 2%대의 Request Timeout의 개선을 위해 Tomcat acceptCount를 상향 조정하였지만, 뚜렷한 변화를 관찰하지 못하였다. 
