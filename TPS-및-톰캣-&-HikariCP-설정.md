@@ -316,28 +316,16 @@
 </p>
 
 **max-connection: 4000**
-<p align="center">
-<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/d3822fbd-070f-46a6-a661-ec04ec09e3f4" width="600"/>  
-</p>
-
 - 성공률: 97.47
 - TPS : 27.98
 - GC stop the world: 13.4ms
 
 **max-connection: 6000**
-<p align="center">
-<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/4cb4e826-4ed5-41e1-b592-c4202502f43a" width="600"/>  
-</p>
-
 - 성공률: 98.58
 - TPS: 27.8
 - GC stop the world: 16.6ms
 
 **max-connection: 8000**
-<p align="center">
-<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/4710221c-77b0-4462-8db7-1ae388438641" width="600"/>  
-</p>
-
 - 성공률: 98.53
 - TPS:29.95
 - GC stop the world: 66.1ms
