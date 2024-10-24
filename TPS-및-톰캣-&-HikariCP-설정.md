@@ -312,7 +312,7 @@
 </p>
 
 <p align="center">
-<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/edfe37c9-40f4-41cd-928c-bf27cd65599" width="600"/>  
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/837cc660-e3c2-4edd-8fb5-c56a4e07e423" width="600"/>  
 </p>
 
 **max-connection: 4000**
