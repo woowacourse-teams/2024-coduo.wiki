@@ -6,8 +6,13 @@
 - 데이터베이스 테이블당 더미 데이터 70만~100만건 적재
 
 # TPS 목표
+## 벤치마크 할 서비스 - 백준
+- 프로그래밍 관련 교육 서비스 중 보편적으로 많이 사용되는 알고리즘 서비스 백준 선택
 
-- 우아한테크코스 7기 약 200명을 대상으로 원활한 서비스 제공이 가능해야 한다.
+## TPS 목표
+- 백준 페이지 뷰 수를 초 단위로 나눈 값을 목표 TPS로 설정했다.
+- 페이지 뷰 수 / 86,400(초/일)
+- 19,080,000 / 86,400 = **220.69**
 
 # 테스트 유형
 
@@ -15,23 +20,15 @@
 - 서비스 사용 흐름을 예측하는 시나리오 기반 API 다중 테스트
 
 # 1. 단일 테스트
-
+![image](https://github.com/user-attachments/assets/ac4fc0ab-62f4-43d2-8f33-a3131138395a)
+- 가상 사용자 200백명을 대상으로 2분간 50명씩 늘려가며 총 8분동안 테스트
 ## 페어룸
 
 ### 페어룸 생성 TPS    
 > 시나리오: 각 사용자는 1초에 한번씩 `[POST] /api/pair-room` API를 호출한다.
-
-![image](https://github.com/user-attachments/assets/ac4fc0ab-62f4-43d2-8f33-a3131138395a)
-- 가상 사용자 추이 0~ 200(8분간)
     
 ![image](https://github.com/user-attachments/assets/7ce61f77-1fd9-47c6-9dca-ed7dd7c2acd5)
 - TPS 추이 
-    
-![image](https://github.com/user-attachments/assets/4c10d5ba-b3ac-45a0-8a7f-7d935b2b9feb)
-- 요청 지속 시간 추이
-    
-![image](https://github.com/user-attachments/assets/3684c3d8-8fa8-4447-99db-2038a58d124d)
-- 요청 block 시간 추이
     
 ![image](https://github.com/user-attachments/assets/c03b4695-d453-44ca-9463-7bc6bca0d565)
 - 성능 테스트 실행 결과 메트릭
@@ -46,15 +43,8 @@
 ### 페어룸 조회 TPS
 > 시나리오: 각 사용자는 1초에 한번씩  `[GET] /api/pair-room/{accessCode}` API를 호출한다.
     
-![image](https://github.com/user-attachments/assets/921983e4-a2a7-4f85-bacb-0ec2a2a3fdf0)
-- 가상 사용자 추이 
 ![image](https://github.com/user-attachments/assets/6c9e42b6-60cf-4bcd-83f2-941935e71385)  
 - TPS 추이 
-![image](https://github.com/user-attachments/assets/96bdfee7-f2c2-4649-897a-c04483835f4e)
-- 요청 지속 시간 추이
-    
-![image](https://github.com/user-attachments/assets/5b35648e-bfe8-4ba9-a6fa-8aef5cc7d8c1)
-- 요청 block 시간 추이
     
 ![image](https://github.com/user-attachments/assets/ea2746cf-fb7e-44e3-a1e8-6872c2d9d2d7)
 - 성능 테스트 실행 결과 메트릭
@@ -66,17 +56,8 @@
     
 > 시나리오: 각 사용자는 1초에 한번씩 `[PATCH] /api/pair-room/{accessCode}/status` API를 호출한다.
     
-![image](https://github.com/user-attachments/assets/b71fc723-b4c5-4156-9c82-3ba22c824441)
-- 가상 사용자 추이 0~ 200
 ![image](https://github.com/user-attachments/assets/eab90f1f-bc04-4703-ab28-1a54ccac60c4)
 - TPS 추이 
-    
-![image](https://github.com/user-attachments/assets/326a4c00-5b92-4081-962f-3121361a4399)
-- 요청 지속 시간 추이
-
-![image](https://github.com/user-attachments/assets/af629b7a-ab6c-4ecc-b886-a57a90de8f4e)
-
-- 요청 block 시간 추이
 
 ![image](https://github.com/user-attachments/assets/4418bfd8-55eb-4e0d-b178-f1e91ad03e65)
 - 성능 테스트 실행 결과 메트릭
@@ -93,17 +74,8 @@
 > 1. `[POST] /api/pair-room`  방 생성
 > 2. `[POST] /api/{accessCode}/todos`  방에 TODO 리스트 생성
     
-![image](https://github.com/user-attachments/assets/84650352-beb6-4423-942e-e3c167c4e6f2)
-- 가상 사용자 추이 
-    
 ![image](https://github.com/user-attachments/assets/a91ce28a-cd38-4acd-8328-8ccb8e0531b3)
 - TPS 추이
-    
-![image](https://github.com/user-attachments/assets/516509aa-8f42-4e4e-a348-e0b07fe68afc)
-- 요청 지속 시간 추이
-    
-![image](https://github.com/user-attachments/assets/87ae2931-62a8-440e-9c1e-5ca78d6db312)
-- 요청 block 시간 추이
     
 ![image](https://github.com/user-attachments/assets/c2ab0ed3-cd02-4a62-8a00-400eab82560b)
 - 성능 테스트 실행 결과 메트릭
@@ -121,17 +93,8 @@
 > 1. `[POST] /api/{accessCode}/todos`  방에 TODO 리스트 생성
 > 2. `[GET] /api/{accessCode}/todos` TODO 리스트 조회
     
-![image](https://github.com/user-attachments/assets/de69c071-5ce6-4477-a551-d047d2a231be)
-- 가상 사용자 추이 
-    
 ![image](https://github.com/user-attachments/assets/31de8bae-5167-47b9-8c8f-d15111cb9e89)
 - TPS 추이
-    
-![image](https://github.com/user-attachments/assets/a9777dd0-980f-4ad3-90a3-700b02860660)
-- 요청 지속 시간 추이
-    
-![image](https://github.com/user-attachments/assets/347e4016-1ea1-47c7-8801-9487de3299cb)
-- 요청 block 시간 추이
     
 ![image](https://github.com/user-attachments/assets/a941673e-014a-4c9b-be8f-7b1c7f0bcd1a)
 - 성능 테스트 실행 결과 메트릭
@@ -151,17 +114,8 @@
     
 > 시나리오: 각 사용자는 1초에 한번씩 `[POST] /api/{accessCode}/reference-link` API를 호출한다.
     
-![image](https://github.com/user-attachments/assets/9244520a-4cca-4195-ae65-2819a46359e5)
-- 가상 사용자 추이 
-    
 ![image](https://github.com/user-attachments/assets/aed09f76-563b-4f5a-9c28-1427f715dfa7)
 - TPS 추이
-    
-![image](https://github.com/user-attachments/assets/0ffe9639-a5d3-4280-b260-bcc1b25e8c34)
-- 요청 지속 시간 추이
-    
-![image](https://github.com/user-attachments/assets/4763b1d2-fa67-49b4-81ff-8ab849b39ced)
-- 요청 block 시간 추이
     
 ![image](https://github.com/user-attachments/assets/6b1d9d81-6abf-4f16-b82e-972b7784e748)
 - 성능 테스트 실행 결과 메트릭
@@ -174,10 +128,7 @@
 ### 카테고리 생성 TPS
     
 > 각 사용자는 1초에 한번씩 `[POST] /api/{accessCode}/category` API를 호출한다.
-
-![image](https://github.com/user-attachments/assets/06a56cc0-6496-4095-bf76-887ca29b7ad9)
-- 가상 사용자 추이 
-    
+ 
 ![image](https://github.com/user-attachments/assets/5ef1178a-8e4f-405d-a806-12d6925cbc30)
 - 초당 요청 성공률
 
@@ -223,7 +174,6 @@
 **테스트 환경**
 
 ![image](https://github.com/user-attachments/assets/43c74d68-a7d9-4bf3-a914-2a87fa31ee1e)
-
 
 - 0~4분: 50명 순차적으로 증가
 - 4~8분: 100명 순차적으로 증가
