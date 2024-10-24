@@ -289,10 +289,8 @@
 ### 1. max-thread
 
 <p align="center">
-<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/1b475a59-84ee-4f0f-a418-5e73fca5ccc0" width="600"/>  
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/6ee10eaf-b320-4956-975a-9cdef7adfe90" width="600"/>  
 </p>
-
-- 왼쪽부터 시간 순으로 각각 스레드 수 300개, 200개, 100개이다.
 
 **max-thread: 100**
 - TPS:30.72
