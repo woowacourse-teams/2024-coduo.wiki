@@ -35,7 +35,7 @@
 - [📃 테스트 명세서](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%93%83-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%AA%85%EC%84%B8%EC%84%9C)
 
 ### 성능 개선 & 접근성 개선 리포트
-- [📈 성능 개선]()
+- [📈 성능 개선](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%93%88-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0)
 - [🦽 접근성 개선](https://github.com/woowacourse-teams/2024-coduo/wiki/%F0%9F%A6%BD-%EC%A0%91%EA%B7%BC%EC%84%B1-%EA%B0%9C%EC%84%A0)
 
 ### 인프라
