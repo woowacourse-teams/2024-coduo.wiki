@@ -259,7 +259,7 @@
 - 특정 상황에서 connection이 반환되지 않아 요청이 pending 상태가 된다.
     - 178명 이상 접속 시 hikari connection 급격하게 증가
 
-### Pool 개수 별 수치 변화
+### Max Pool Size 별 수치 변화
 
 <p align="center">
 <img alt="image.png" height="330" src="https://github.com/user-attachments/assets/6dcc7b7e-ca87-4385-88e6-a611bf5d41cb" width="600"/>  
