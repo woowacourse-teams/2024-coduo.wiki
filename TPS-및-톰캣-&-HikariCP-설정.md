@@ -358,4 +358,4 @@
 <img alt="image.png" height="330" src="https://github.com/user-attachments/assets/cd8f7d26-c867-407f-a896-c9c4876e1639" width="600"/>  
 </p>
 
-220.47TPS로 목표치와 근사한 결과를 확인했다.
+**220.47TPS**로 목표치와 근사한 결과를 확인했다.
