@@ -241,50 +241,125 @@
 ### 1. Max Connection Pool 20
 
 <p align="center">
-<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/cde7879b-29d1-4a98-b7cb-21649cc9095d" width="600"/>  
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/19e25d98-ad21-438e-bd1b-2b3d60d94637" width="600"/>  
 </p>
 
-**HikariCP TPS Performance**
 
 **Result**
-- Notable DB bottleneck occurred.
+- TPS: 7.9
+- In certain situations, connections are not returned, causing requests to remain in a pending state.
+  - When more than 150 users connect, the Hikari connections increase rapidly.
 
-### 2. Max Connection Pool 50
+### 2. Max Connection Pool 10
 
 <p align="center">
-<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/ff96c7ee-5021-4856-b6f2-8fc549f6bc73" width="600"/>  
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/f06bed07-eefd-4ac6-90f6-8cf554255c97" width="600"/>  
 </p>
 
-**HikariCP TPS Performance**
 
 **Result**
-- Improved performance.
+- TPS: 10.8
+- In certain situations, connections are not returned, causing requests to remain in a pending state.
+  - When more than 178 users connect, the Hikari connections increase rapidly.
 
-### 3. Max Connection Pool 100
+### Changes in Values by Max Pool Size
 
 <p align="center">
-<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/38204566-1f75-4e0b-b42a-81f8281cf0d4" width="600"/>  
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/6dcc7b7e-ca87-4385-88e6-a611bf5d41cb" width="600"/>  
 </p>
-
-**HikariCP TPS Performance**
-
-**Result**
-- Improved performance.
-
-### 4. Max Connection Pool 200
 
 <p align="center">
-<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/d7c31b34-146e-4e63-b2d7-c55fcf44b41f" width="600"/>  
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/1c802b2a-f7a5-4c05-8853-409ddd6f6467" width="600"/>  
 </p>
 
-**HikariCP TPS Performance**
+- From left to right, the number of max connections in the pool is 10, 20, and 5.
+- The measurement results showed that the default setting of 10 connections had the highest TPS, while both 20 and 5 connections exhibited similar values.
+- Additionally, the measurement results indicated that the number of connections in the pending state was the lowest when the default setting of 10 connections was used.
 
-**Result**
-- 2.24% failure rate
+> Conclusion: It was confirmed that HikariCP is most efficient with a max pool size of 10 connections.
+
 
 ---
 
-## Conclusion
+## Tomcat Configuration Adjustments
 
-- Proposed increasing HikariCP max-pool size from 20 to 100.
-- Adjusting Tomcat `max threads`, `max connections`, and `accept count` will also be necessary.
+Due to database bottlenecks making significant measurements impossible, scenarios were simplified, and the limits of HTTP requests and TPS were measured under sudden large loads.
+
+### Testing Environment
+- 0~1 minute: 100 users
+- 1~2 minutes: 200 users
+- 1 minute~1 minute 30 seconds: 300 users
+
+### 1. Max-Thread
+
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/6ee10eaf-b320-4956-975a-9cdef7adfe90" width="600"/>  
+</p>
+
+**Max-Thread: 100**
+- TPS: 30.72
+- Success Rate: 94.79%
+
+**Max-Thread: 150**
+- TPS: 29.35
+- Success Rate: 98.25%
+
+**Max-Thread: 200**
+- TPS: 29.10
+- Success Rate: 97.03%
+
+> Conclusion: Although there is no significant difference in TPS, the success rate is most stable at a max-thread of 150, with a rate of 98.53%.
+
+### 2. Max-Connection
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/0f210cb6-de27-4b4d-ab79-46983173dfb1" width="600"/>  
+</p>
+
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/837cc660-e3c2-4edd-8fb5-c56a4e07e423" width="600"/>  
+</p>
+
+**Max-Connection: 4000**
+- Success Rate: 97.47%
+- TPS: 27.98
+- GC Stop the World: 13.4ms
+
+**Max-Connection: 6000**
+- Success Rate: 98.58%
+- TPS: 27.8
+- GC Stop the World: 16.6ms
+
+**Max-Connection: 8000**
+- Success Rate: 98.53%
+- TPS: 29.95
+- GC Stop the World: 66.1ms
+
+> Conclusion: There is little notable change in TPS values due to adjustments in Tomcat's Max-Connection. However, reducing it from 8192 to 6000 improved the GC Stop the World duration by about four times.
+
+### 3. Accept Count
+**Accept-Count: 100**
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/29d77ea8-50d2-441f-9389-963bc8adb9ce" width="600"/>  
+</p>
+
+**Accept-Count: 200**
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/26a37c42-6faa-4618-946f-2d936aa6c81b" width="600"/>  
+</p>
+
+> Conclusion: Although Tomcat's acceptCount was increased to improve the request timeout by about 2%, no significant changes were observed.
+
+## Results
+**Applied Values**
+- HikariCP Max-Pool-Size: 10
+- Tomcat Max-Thread: 150
+- Tomcat Accept-Count: 100
+- Tomcat Max-Connection: 6000
+
+The final TPS was measured using the same environment (db.m6gd.large) as the operational server along with the predicted expected values.
+
+<p align="center">
+<img alt="image.png" height="330" src="https://github.com/user-attachments/assets/cd8f7d26-c867-407f-a896-c9c4876e1639" width="600"/>  
+</p>
+
+**220.47 TPS** was confirmed, which is close to the target value.
