@@ -5,7 +5,6 @@
 - There was a logic that performed a full scan of all pair rooms to check for duplicate access codes during pair room creation.
 - This issue was not noticeable with a small amount of data, but as the data grew, it put a strain on the server, resulting in long response times for creation requests.
 
-[PR](https://github.com/woowacourse-teams/2024-coduo/pull/602)
 
 ### Link Retrieval
 
@@ -15,8 +14,6 @@
 ![image](https://github.com/user-attachments/assets/43c52e78-03d1-4db1-87a1-6d0539df483e)
 
 - A bottleneck occurred during the execution of `findAll()`, taking over 5 minutes.
-
-[PR](https://github.com/woowacourse-teams/2024-coduo/pull/618)
 
 ### Member Logic
 
